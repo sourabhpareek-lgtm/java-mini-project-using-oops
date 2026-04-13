@@ -86,14 +86,14 @@ Enter choice:
 3. Search Contact
 4. Exit
 Enter choice: 1
-Enter name: Rahul
-Enter phone: 9876543210
+Enter name: ss
+Enter phone: 1234567890
 Contact Added!
 
 Enter choice: 2
 
 Contact List:
-Name: Rahul, Phone: 9876543210
+Name: ss, Phone: 1234567890
 ```
 
 ---
@@ -101,7 +101,7 @@ Name: Rahul, Phone: 9876543210
 ## 🙋 Author
 
 **Your Name**  
-B.Tech / Diploma Student | Java OOP Mini Project  
+B.Tech | Java OOP Mini Project  
 GitHub: [@your-username](https://github.com/your-username)
 
 ---
