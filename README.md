@@ -25,7 +25,7 @@ A simple **Phone Book application** built in Java using **Object-Oriented Progra
 ## 📁 Project Structure
 
 ```
-PhoneBook/
+oops/
 │
 └── phone.java       # Main Java file containing Contact class and main logic
 ```
@@ -41,12 +41,12 @@ PhoneBook/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/phonebook-java.git
+   git clone https://github.com/sourabhpareek/phone-java.git
    ```
 
 2. Navigate to the project folder:
    ```bash
-   cd phonebook-java
+   cd phone-java
    ```
 
 3. Compile the Java file:
@@ -102,7 +102,7 @@ Name: ss, Phone: 1234567890
 
 **Your Name**  
 B.Tech | Java OOP Mini Project  
-GitHub: [@your-username](https://github.com/your-username)
+GitHub: [[sourabhpareek](https://github.com/sourabhpareek-lgtm)]
 
 ---
 
